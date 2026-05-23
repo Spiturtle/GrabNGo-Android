@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="12dp">
+    <TextView android:id="@+id/adminMealTitleText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/grabngo_primary" android:textSize="15sp" android:textStyle="bold" />
+    <EditText android:id="@+id/adminMealNameInput" style="@style/GrabNGoInput" android:layout_marginTop="10dp" android:hint="Name" android:inputType="text" />
+    <EditText android:id="@+id/adminMealDescriptionInput" android:layout_width="match_parent" android:layout_height="72dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:gravity="top" android:hint="Description" android:inputType="textMultiLine" android:padding="12dp" android:textColor="@color/grabngo_text" android:textColorHint="@color/grabngo_muted" android:textSize="13sp" />
+    <EditText android:id="@+id/adminMealPriceInput" style="@style/GrabNGoInput" android:layout_marginTop="10dp" android:hint="Price" android:inputType="numberDecimal" />
+    <CheckBox android:id="@+id/adminMealAvailableInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Available" android:textColor="@color/grabngo_primary" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+        <Button android:id="@+id/adminMealUpdateButton" style="@style/GrabNGoButton" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:background="@drawable/bg_button_primary" android:text="Update" />
+        <Button android:id="@+id/adminMealDeleteButton" style="@style/GrabNGoButton" android:layout_width="0dp" android:layout_height="42dp" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/bg_button_danger" android:text="Delete" />
+    </LinearLayout>
+</LinearLayout>

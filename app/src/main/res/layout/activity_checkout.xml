@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/grabngo_background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_header_dark" android:orientation="vertical" android:padding="18dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Checkout" android:textColor="@color/grabngo_white" android:textSize="22sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="Cart > Pickup Time > Payment > Confirm" android:textColor="#99FFFFFF" android:textSize="12sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <TextView style="@style/GrabNGoSectionTitle" android:text="Order summary" />
+            <LinearLayout android:id="@+id/checkoutSummaryContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="12dp" />
+            <TextView android:id="@+id/checkoutTotalText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_card" android:padding="14dp" android:textColor="@color/grabngo_secondary" android:textSize="18sp" android:textStyle="bold" />
+            <TextView style="@style/GrabNGoSectionTitle" android:text="Pickup date" />
+            <EditText android:id="@+id/checkoutDateInput" style="@style/GrabNGoInput" android:hint="yyyy-MM-dd" android:inputType="none" android:focusable="false" android:clickable="true" />
+            <TextView style="@style/GrabNGoSectionTitle" android:text="Pickup time" />
+            <EditText android:id="@+id/checkoutTimeInput" style="@style/GrabNGoInput" android:hint="HH:mm" android:inputType="none" android:focusable="false" android:clickable="true" />
+            <TextView style="@style/GrabNGoSectionTitle" android:text="Payment method" />
+            <Spinner android:id="@+id/checkoutPaymentSpinner" android:layout_width="match_parent" android:layout_height="48dp" android:background="@drawable/bg_input" android:entries="@array/payment_methods" android:paddingStart="8dp" android:paddingEnd="8dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:lineSpacingExtra="3dp" android:text="Note: the current backend repository does not expose a paymentMethod field on order creation, so this is stored locally after checkout." android:textColor="@color/grabngo_muted" android:textSize="12sp" />
+            <ProgressBar android:id="@+id/checkoutLoading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" android:visibility="gone" />
+            <Button android:id="@+id/checkoutConfirmButton" style="@style/GrabNGoButton" android:layout_marginTop="12dp" android:background="@drawable/bg_button_primary" android:text="Confirm order" />
+            <Button android:id="@+id/checkoutBackButton" style="@style/GrabNGoButton" android:layout_marginTop="8dp" android:background="@drawable/bg_button_light" android:text="Back to cart" android:textColor="@color/grabngo_primary" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

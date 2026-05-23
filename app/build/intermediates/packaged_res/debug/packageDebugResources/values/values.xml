@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="order_statuses">
+        <item>PENDING</item>
+        <item>PREPARING</item>
+        <item>READY</item>
+        <item>COMPLETED</item>
+        <item>CANCELLED</item>
+    </string-array>
+    <string-array name="payment_methods">
+        <item>Cash</item>
+        <item>GCash</item>
+        <item>GoTyme</item>
+    </string-array>
+    <string-array name="pickup_times">
+        <item>10:00 AM</item>
+        <item>10:30 AM</item>
+        <item>11:00 AM</item>
+        <item>11:30 AM</item>
+        <item>12:00 PM</item>
+        <item>12:30 PM</item>
+        <item>1:00 PM</item>
+        <item>1:30 PM</item>
+        <item>2:00 PM</item>
+    </string-array>
+    <color name="grabngo_background">#EDF2F4</color>
+    <color name="grabngo_border">#E2E6EA</color>
+    <color name="grabngo_error">#ED4848</color>
+    <color name="grabngo_header_overlay">#1AFFFFFF</color>
+    <color name="grabngo_header_search">#1FFFFFFF</color>
+    <color name="grabngo_muted">#8A8FA8</color>
+    <color name="grabngo_neutral_bg">#F0F2F5</color>
+    <color name="grabngo_orange_light">#FDF0EA</color>
+    <color name="grabngo_primary">#2B2D42</color>
+    <color name="grabngo_secondary">#EF7B45</color>
+    <color name="grabngo_success">#2D7D46</color>
+    <color name="grabngo_success_bg">#EAF6EE</color>
+    <color name="grabngo_text">#1E1E24</color>
+    <color name="grabngo_warning">#C05E1D</color>
+    <color name="grabngo_white">#FFFFFF</color>
+    <string name="app_name">GrabNGo</string>
+    <style name="GrabNGoButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/grabngo_white</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+    </style>
+    <style name="GrabNGoInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textColor">@color/grabngo_text</item>
+        <item name="android:textColorHint">@color/grabngo_muted</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="GrabNGoLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/grabngo_primary</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+    <style name="GrabNGoSectionTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/grabngo_primary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+    <style name="Theme.GrabNGo" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/grabngo_primary</item>
+        <item name="android:navigationBarColor">@color/grabngo_primary</item>
+        <item name="android:colorAccent">@color/grabngo_secondary</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

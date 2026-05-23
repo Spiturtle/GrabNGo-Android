@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".GrabNGoApplication"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:label="GrabNGo"
+        android:roundIcon="@drawable/ic_launcher_foreground"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GrabNGo">
+        <activity android:name=".activities.OrderDetailsActivity" />
+        <activity android:name=".activities.OrderConfirmationActivity" />
+        <activity android:name=".activities.AdminDashboardActivity" />
+        <activity android:name=".activities.AdminLoginActivity" />
+        <activity android:name=".activities.ProfileActivity" />
+        <activity android:name=".activities.OrderHistoryActivity" />
+        <activity android:name=".activities.CheckoutActivity" />
+        <activity android:name=".activities.CartActivity" />
+        <activity android:name=".activities.MealDetailActivity" />
+        <activity android:name=".activities.DashboardActivity" />
+        <activity android:name=".activities.RegisterActivity" />
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

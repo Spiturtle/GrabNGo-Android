@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.it342g7.grabngo"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="24"
+        android:targetSdkVersion="35" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name="com.it342g7.grabngo.GrabNGoApplication"
+        android:allowBackup="true"
+        android:debuggable="true"
+        android:extractNativeLibs="false"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:label="GrabNGo"
+        android:roundIcon="@drawable/ic_launcher_foreground"
+        android:supportsRtl="true"
+        android:testOnly="true"
+        android:theme="@style/Theme.GrabNGo" >
+        <activity android:name="com.it342g7.grabngo.activities.OrderDetailsActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.OrderConfirmationActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.AdminDashboardActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.AdminLoginActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.ProfileActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.OrderHistoryActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.CheckoutActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.CartActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.MealDetailActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.DashboardActivity" />
+        <activity android:name="com.it342g7.grabngo.activities.RegisterActivity" />
+        <activity
+            android:name="com.it342g7.grabngo.activities.LoginActivity"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

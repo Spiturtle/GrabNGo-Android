@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="12dp">
+    <TextView android:id="@+id/adminOrderTitleText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/grabngo_primary" android:textSize="15sp" android:textStyle="bold" />
+    <TextView android:id="@+id/adminOrderStudentText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textColor="@color/grabngo_text" android:textSize="12sp" />
+    <TextView android:id="@+id/adminOrderEmailText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/grabngo_muted" android:textSize="12sp" />
+    <TextView android:id="@+id/adminOrderMealText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:textColor="@color/grabngo_text" android:textSize="12sp" />
+    <TextView android:id="@+id/adminOrderPickupText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/grabngo_muted" android:textSize="12sp" />
+    <Spinner android:id="@+id/adminOrderStatusSpinner" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:entries="@array/order_statuses" android:paddingStart="8dp" android:paddingEnd="8dp" />
+    <Button android:id="@+id/adminOrderUpdateButton" style="@style/GrabNGoButton" android:layout_marginTop="10dp" android:background="@drawable/bg_button_primary" android:text="Update status" />
+</LinearLayout>

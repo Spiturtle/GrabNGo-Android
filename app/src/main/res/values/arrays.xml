@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="pickup_times">
+        <item>10:00 AM</item>
+        <item>10:30 AM</item>
+        <item>11:00 AM</item>
+        <item>11:30 AM</item>
+        <item>12:00 PM</item>
+        <item>12:30 PM</item>
+        <item>1:00 PM</item>
+        <item>1:30 PM</item>
+        <item>2:00 PM</item>
+    </string-array>
+    <string-array name="payment_methods">
+        <item>Cash</item>
+        <item>GCash</item>
+        <item>GoTyme</item>
+    </string-array>
+    <string-array name="order_statuses">
+        <item>PENDING</item>
+        <item>PREPARING</item>
+        <item>READY</item>
+        <item>COMPLETED</item>
+        <item>CANCELLED</item>
+    </string-array>
+</resources>

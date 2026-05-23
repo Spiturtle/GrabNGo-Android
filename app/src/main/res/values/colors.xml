@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="grabngo_primary">#2B2D42</color>
+    <color name="grabngo_secondary">#EF7B45</color>
+    <color name="grabngo_background">#EDF2F4</color>
+    <color name="grabngo_error">#ED4848</color>
+    <color name="grabngo_text">#1E1E24</color>
+    <color name="grabngo_white">#FFFFFF</color>
+    <color name="grabngo_orange_light">#FDF0EA</color>
+    <color name="grabngo_muted">#8A8FA8</color>
+    <color name="grabngo_border">#E2E6EA</color>
+    <color name="grabngo_success">#2D7D46</color>
+    <color name="grabngo_success_bg">#EAF6EE</color>
+    <color name="grabngo_warning">#C05E1D</color>
+    <color name="grabngo_neutral_bg">#F0F2F5</color>
+    <color name="grabngo_header_overlay">#1AFFFFFF</color>
+    <color name="grabngo_header_search">#1FFFFFFF</color>
+</resources>

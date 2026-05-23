@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grabngo_primary"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:background="@drawable/bg_circle_orange"
+            android:gravity="center"
+            android:text="&#x1F393;"
+            android:textSize="26sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Create account"
+            android:textColor="@color/grabngo_white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Student pre-ordering access"
+            android:textColor="#88FFFFFF"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_auth_form"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView style="@style/GrabNGoLabel" android:text="STUDENT ID" />
+            <EditText android:id="@+id/registerStudentIdInput" style="@style/GrabNGoInput" android:hint="YY-NNNN-NNN" android:inputType="text" />
+
+            <TextView style="@style/GrabNGoLabel" android:layout_marginTop="12dp" android:text="FULL NAME" />
+            <EditText android:id="@+id/registerFullNameInput" style="@style/GrabNGoInput" android:hint="Full name" android:inputType="textPersonName" />
+
+            <TextView style="@style/GrabNGoLabel" android:layout_marginTop="12dp" android:text="EMAIL" />
+            <EditText android:id="@+id/registerEmailInput" style="@style/GrabNGoInput" android:hint="Institutional email" android:inputType="textEmailAddress" />
+
+            <TextView style="@style/GrabNGoLabel" android:layout_marginTop="12dp" android:text="PASSWORD" />
+            <EditText android:id="@+id/registerPasswordInput" style="@style/GrabNGoInput" android:hint="Password" android:inputType="textPassword" />
+
+            <TextView style="@style/GrabNGoLabel" android:layout_marginTop="12dp" android:text="CONFIRM PASSWORD" />
+            <EditText android:id="@+id/registerConfirmInput" style="@style/GrabNGoInput" android:hint="Confirm password" android:inputType="textPassword" />
+
+            <ProgressBar android:id="@+id/registerLoading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" android:visibility="gone" />
+
+            <Button android:id="@+id/registerSubmitButton" style="@style/GrabNGoButton" android:layout_marginTop="12dp" android:background="@drawable/bg_button_primary" android:text="Register" />
+            <Button android:id="@+id/registerBackButton" style="@style/GrabNGoButton" android:layout_marginTop="8dp" android:background="@drawable/bg_button_light" android:text="Back to login" android:textColor="@color/grabngo_primary" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

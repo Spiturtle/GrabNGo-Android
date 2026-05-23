@@ -1,0 +1,81 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.it342g7.grabngo.app-debug-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\KeithDaniel\\Desktop\\SOLO PROJECT\\GrabNGoAndroid\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "4,10,5,15,16,9,14,8,2,3,11,12,6,13,7",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "157,456,210,711,770,408,658,353,55,105,505,555,258,608,305",
+                        "endColumns": "52,48,47,58,57,47,52,54,49,51,49,52,46,49,47",
+                        "endOffsets": "205,500,253,765,823,451,706,403,100,152,550,603,300,653,348"
+                    },
+                    "to": {
+                        "startLines": "25,26,27,28,29,30,31,32,33,34,35,36,37,38,39",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "734,787,836,884,943,1001,1049,1102,1157,1207,1259,1309,1362,1409,1459",
+                        "endColumns": "52,48,47,58,57,47,52,54,49,51,49,52,46,49,47",
+                        "endOffsets": "782,831,879,938,996,1044,1097,1152,1202,1254,1304,1357,1404,1454,1502"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\KeithDaniel\\Desktop\\SOLO PROJECT\\GrabNGoAndroid\\app\\src\\main\\res\\values\\arrays.xml",
+                    "from": {
+                        "startLines": "18,13,2",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "524,381,55",
+                        "endLines": "24,17,12",
+                        "endColumns": "19,19,19",
+                        "endOffsets": "729,519,376"
+                    },
+                    "to": {
+                        "startLines": "2,9,14",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,265,408",
+                        "endLines": "8,13,24",
+                        "endColumns": "19,19,19",
+                        "endOffsets": "260,403,729"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\KeithDaniel\\Desktop\\SOLO PROJECT\\GrabNGoAndroid\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "44",
+                        "endOffsets": "95"
+                    },
+                    "to": {
+                        "startLines": "40",
+                        "startColumns": "4",
+                        "startOffsets": "1507",
+                        "endColumns": "44",
+                        "endOffsets": "1547"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\KeithDaniel\\Desktop\\SOLO PROJECT\\GrabNGoAndroid\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "11,25,37,47,2",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "563,1216,1790,2240,55",
+                        "endLines": "23,35,45,55,9",
+                        "endColumns": "12,12,12,12,12",
+                        "endOffsets": "1210,1784,2234,2688,557"
+                    },
+                    "to": {
+                        "startLines": "41,54,65,74,83",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "1552,2204,2777,3226,3679",
+                        "endLines": "53,64,73,82,90",
+                        "endColumns": "12,12,12,12,12",
+                        "endOffsets": "2199,2772,3221,3674,4181"
+                    }
+                }
+            ]
+        }
+    ]
+}

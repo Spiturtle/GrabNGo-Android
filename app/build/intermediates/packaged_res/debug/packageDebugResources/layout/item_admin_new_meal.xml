@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="12dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Add New Meal" android:textColor="@color/grabngo_primary" android:textSize="16sp" android:textStyle="bold" />
+    <EditText android:id="@+id/adminNewMealNameInput" style="@style/GrabNGoInput" android:layout_marginTop="10dp" android:hint="New meal name" android:inputType="text" />
+    <EditText android:id="@+id/adminNewMealDescriptionInput" android:layout_width="match_parent" android:layout_height="72dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:gravity="top" android:hint="New meal description" android:inputType="textMultiLine" android:padding="12dp" android:textColor="@color/grabngo_text" android:textColorHint="@color/grabngo_muted" android:textSize="13sp" />
+    <EditText android:id="@+id/adminNewMealPriceInput" style="@style/GrabNGoInput" android:layout_marginTop="10dp" android:hint="New meal price" android:inputType="numberDecimal" />
+    <CheckBox android:id="@+id/adminNewMealAvailableInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:checked="true" android:text="Available" android:textColor="@color/grabngo_primary" />
+    <Button android:id="@+id/adminNewMealCreateButton" style="@style/GrabNGoButton" android:layout_marginTop="10dp" android:background="@drawable/bg_button_primary" android:text="Create meal" />
+</LinearLayout>

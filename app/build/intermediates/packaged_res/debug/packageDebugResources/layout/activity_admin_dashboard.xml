@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/grabngo_background" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_header_dark" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Admin Dashboard" android:textColor="@color/grabngo_white" android:textSize="22sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Cafeteria order and meal management" android:textColor="#99FFFFFF" android:textSize="13sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+            <Button android:id="@+id/adminRefreshOrdersButton" style="@style/GrabNGoButton" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:background="@drawable/bg_button_secondary" android:text="Orders" android:textColor="@color/grabngo_secondary" android:textSize="12sp" />
+            <Button android:id="@+id/adminRefreshMealsButton" style="@style/GrabNGoButton" android:layout_width="0dp" android:layout_height="38dp" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/bg_button_secondary" android:text="Meals" android:textColor="@color/grabngo_secondary" android:textSize="12sp" />
+            <Button android:id="@+id/adminLogoutButton" style="@style/GrabNGoButton" android:layout_width="0dp" android:layout_height="38dp" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/bg_button_danger" android:text="Logout" android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/adminDashboardLoading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" android:visibility="gone" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <TextView style="@style/GrabNGoSectionTitle" android:text="Orders" />
+            <LinearLayout android:id="@+id/adminOrderContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            <TextView style="@style/GrabNGoSectionTitle" android:text="Meals" />
+            <LinearLayout android:id="@+id/adminMealContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

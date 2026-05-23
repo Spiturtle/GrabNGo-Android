@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grabngo_primary"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="210dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_circle_orange"
+            android:gravity="center"
+            android:text="&#x1F6CD;"
+            android:textSize="28sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="GrabNGo"
+            android:textColor="@color/grabngo_white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Order ahead, skip the line"
+            android:textColor="#88FFFFFF"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_auth_form"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                style="@style/GrabNGoLabel"
+                android:text="EMAIL" />
+
+            <EditText
+                android:id="@+id/loginEmailInput"
+                style="@style/GrabNGoInput"
+                android:hint="hello@email.com"
+                android:inputType="textEmailAddress" />
+
+            <TextView
+                style="@style/GrabNGoLabel"
+                android:layout_marginTop="14dp"
+                android:text="PASSWORD" />
+
+            <EditText
+                android:id="@+id/loginPasswordInput"
+                style="@style/GrabNGoInput"
+                android:hint="Password"
+                android:inputType="textPassword" />
+
+            <ProgressBar
+                android:id="@+id/loginLoading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="12dp"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/loginButton"
+                style="@style/GrabNGoButton"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="Sign in" />
+
+            <Button
+                android:id="@+id/registerButton"
+                style="@style/GrabNGoButton"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_button_secondary"
+                android:text="Create student account"
+                android:textColor="@color/grabngo_secondary" />
+
+            <Button
+                android:id="@+id/adminLoginButton"
+                style="@style/GrabNGoButton"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_button_light"
+                android:text="Admin login"
+                android:textColor="@color/grabngo_primary" />
+
+            <TextView
+                android:id="@+id/backendText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:text="Backend: https://grabngo-rkkn.onrender.com/"
+                android:textColor="@color/grabngo_muted"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

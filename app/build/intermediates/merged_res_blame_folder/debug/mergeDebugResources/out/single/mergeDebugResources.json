@@ -1,0 +1,198 @@
+[
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_status_error.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_status_error.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_auth_form.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_auth_form.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_order_history.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_order_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_promo.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_promo.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_icon_orange_light.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_icon_orange_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_icon_orange.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_icon_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_item_meal_dashboard.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\item_meal_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_status_success.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_status_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_item_order_history.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\item_order_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_meal_detail.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_meal_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_item_empty_state.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\item_empty_state.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_order_confirmation.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_order_confirmation.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_header_plain.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_header_plain.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_item_checkout_summary.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\item_checkout_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_search_bar.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_search_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_item_order_group.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\item_order_group.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_cart.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_header_icon.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_header_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_nav_dot.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_nav_dot.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_header_dark.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_header_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_status_neutral.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_status_neutral.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_item_admin_meal.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\item_admin_meal.xml"
+    },
+    {
+        "merged": "com.it342g7.grabngo.app-debug-4:/layout_activity_order_details.xml.flat",
+        "source": "com.it342g7.grabngo.app-main-6:/layout/activity_order_details.xml"
+    },
+    {
+        "merged": "com.it342g7.grabngo.app-debug-4:/layout_item_order_group.xml.flat",
+        "source": "com.it342g7.grabngo.app-main-6:/layout/item_order_group.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_divider.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_divider.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_button_secondary.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_button_secondary.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_item_admin_order.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\item_admin_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_item_admin_new_meal.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\item_admin_new_meal.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_button_danger.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_button_danger.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_admin_dashboard.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_circle_orange.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_circle_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_button_dark.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_button_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_promo_tag.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_promo_tag.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_app.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_checkout.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_success_circle.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_success_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_admin_login.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_admin_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_button_light.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_button_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_layout_bottom_nav.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\layout_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\drawable_bg_status_warning.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\drawable\\bg_status_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-debug-4:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\KeithDaniel\\.gradle\\daemon\\9.0.0\\com.it342g7.grabngo.app-main-6:\\layout\\activity_register.xml"
+    }
+]
